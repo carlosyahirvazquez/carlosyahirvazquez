@@ -1,4 +1,3 @@
-
 ![alt text](<github-header-banner (1).png>)
 
 ### HOLAA😉  
@@ -34,3 +33,4 @@ Actualmente estudio en la UTM y en proceso de ser ingeniero en mecatronica
   ## ALGUNAS DE LAS TECNOLOGIAS QUE MANEJO 
  ### LINUX
    ![alt text](tux.avif) ![alt text](1137946.png)![alt text](arduino.png)(![alt text](lightroom.png)
+
