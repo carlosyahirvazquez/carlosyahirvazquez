@@ -4,7 +4,7 @@
 <img src="" align="center" height="12" width="600" />
 </div>  
 
-
+<div align="center">
 Actualmente estudio en la UTM y en proceso de ser ingeniero en mecatronica
 </div>  
   
