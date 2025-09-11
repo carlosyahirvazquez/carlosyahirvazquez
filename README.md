@@ -32,4 +32,4 @@ Actualmente estudio en la UTM y en proceso de ser ingeniero en mecatronica
   
   ## ALGUNAS DE LAS TECNOLOGIAS QUE MANEJO 
  ### LINUX
- 
+ ![alt text](https://mdg.imgix.net/assets/images/tux.png?auto=format&fit=clip&q=40&w=100)
