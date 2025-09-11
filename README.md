@@ -8,7 +8,6 @@
 Actualmente estudio en la UTM y en proceso de ser ingeniero en mecatronica
 </div>  
   
-<div align="center">
 - 🔭Me gusta mucho el tema relacionado a la inteligencia artificial   
   </div>  
 
