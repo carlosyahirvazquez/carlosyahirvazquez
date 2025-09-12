@@ -12,6 +12,9 @@ Actualmente estudio en la UTM y en proceso de ser ingeniero en mecatronica
   
 
 - ❓Preguntame alguna duda que tengas o si quieres conocer a un nuevo amigo
+
+- mis proyectos a futuro es hacer mi tesis con un tema relacionado a inteligencia artifical
+
 ## Connect with me  
 <div align="center">
 <a href="https://github.com/https://github.dev/carlosyahirvazquez/carlosyahirvazquez" target="_blank">
