@@ -1,6 +1,6 @@
 
 ### HOLAA😉  
-![alt text](image.png))
+![alt text](github-header-banner (4).png))
 <div align="center">
 Actualmente estudio en la UTM y en proceso de ser ingeniero en mecatronica
 </div>  
