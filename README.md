@@ -1,6 +1,6 @@
 
 ### HOLAA😉  
-(![alt text](github-header-banner (4).png))
+(![alt text](https://github.com/carlosyahirvazquez/carlosyahirvazquez/blob/main/github-header-banner%20(4).png?raw=true))
 <div align="center">
 Actualmente estudio en la UTM y en proceso de ser ingeniero en mecatronica
 </div>  
